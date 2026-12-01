@@ -1,19 +1,18 @@
 # Profile
 
-## About
-I'm a student studying engineering and currently seeking job opportunities.
 ## Skills
 I'm developing my web development skills and expanding my technical expertise.
 ### Main
 
 - **Docker**
 - **Linux**
+- **Next.js**
+- **AWS**
+- Cloudflare
 - Kubernetes
 - Laravel
-- Next.js / React.js
 - MySQL
-- AWS(cdk, lambda, etc...)
-- Cloudflare
+
 
 ### Learning
 
